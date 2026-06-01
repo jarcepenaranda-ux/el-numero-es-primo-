@@ -1,0 +1,37 @@
+
+	//realize un programa que lea un numero entero y verfique si es primo o no. A. desarrolle el diagraa de flujo describiendo los procesos a realizar B.eplique de manera descirptiva
+	// el proceso a desarrollar C. desarrole el codigo en pseint D. suba su codigoa el repositorio 
+	Proceso VerificarNumeroPrimo
+		
+		Definir numero, i Como Entero
+		Definir primo Como Logico
+		
+		Escribir "Ingrese un numero entero:"
+		Leer numero
+		
+		Si numero <= 1 Entonces
+			Escribir "El numero no es primo"
+		SiNo
+			
+			primo <- Verdadero
+			i <- 2
+			
+			Mientras i < numero Y primo = Verdadero Hacer
+				
+				Si numero MOD i = 0 Entonces
+					primo <- Falso
+				FinSi
+				
+				i <- i + 1
+				
+			FinMientras
+			
+			Si primo = Verdadero Entonces
+				Escribir "El numero es primo"
+			SiNo
+				Escribir "El numero no es primo"
+			FinSi
+			
+		FinSi
+		
+FinProceso
